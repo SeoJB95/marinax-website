@@ -21,6 +21,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/film.css">
+<script defer src="assets/js/film.js"></script>
 </head>
 <body data-global-source="data/global.json" data-content-source="data/home.json">
 <header class="site-header">
@@ -71,8 +73,9 @@
 </a>
 </div>
 </div>
-<figure class="hero-visual reveal">
+<figure class="hero-visual reveal compact">
 <img src="figures/fig.1.png" alt="MarinAX new hull specification workflow, project explorer, and generated 3D hull forms" data-content="page.hero.image" data-content-attr="src" data-content-alt="page.hero.image_alt">
+<button class="watch" aria-controls="promo"><span><b></b>Watch video</span></button>
 </figure>
 </div>
 <div class="hero-foot">
@@ -91,6 +94,15 @@
 </ul>
 </div>
 </div>
+</section>
+<section id="film" aria-labelledby="film-title">
+<h2 id="film-title">See MAX-Hull <em>in Action.</em></h2>
+<figure class="screen">
+<video id="promo" aria-label="MAX-Hull product video" playsinline preload="none" controls poster="assets/media/videos/max-hull.jpg" src="assets/media/videos/max-hull.mp4">
+<track kind="captions" label="English" srclang="en" src="assets/media/videos/max-hull.vtt">
+</video>
+<button class="watch" aria-label="Play MAX-Hull video"><span><b></b>Watch video · 3:30</span></button>
+</figure>
 </section>
 <section id="capabilities" class="section feature feature-reverse capability-feature">
 <div class="feature-copy">

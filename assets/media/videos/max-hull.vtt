@@ -1,0 +1,172 @@
+WEBVTT
+
+00:01.150 --> 00:03.856
+Naval architects know how challenging it is
+
+00:03.856 --> 00:07.803
+to design a type of ship they’ve never worked on before.
+
+00:08.130 --> 00:10.960
+Without a proven parent hull, where do you start?
+
+00:11.060 --> 00:14.984
+Would you believe that principal dimensions and a block coefficient
+
+00:14.984 --> 00:17.830
+could give you a high-quality parent hull?
+
+00:17.930 --> 00:20.293
+And that performance prediction models
+
+00:20.293 --> 00:24.818
+could make it easy to explore a wide range of design alternatives?
+
+00:25.150 --> 00:27.351
+Meet MAX, your AI hull designer,
+
+00:27.351 --> 00:31.355
+built on the expertise of seasoned marine engineers.
+
+00:31.800 --> 00:34.101
+MAX, what do you need to get started?
+
+00:35.170 --> 00:38.067
+Give me the ship type, principal dimensions,
+
+00:38.067 --> 00:40.863
+service speed and block coefficient.
+
+00:41.470 --> 00:44.020
+With these dimensions, the block coefficient
+
+00:44.020 --> 00:46.118
+sets the target displacement.
+
+00:46.920 --> 00:50.949
+Review the values MAX recommends and adjust them as needed.
+
+00:51.100 --> 00:53.370
+We trained our generative AI on
+
+00:53.370 --> 00:55.850
+4,000 real-world hull forms
+
+00:55.850 --> 00:58.540
+across a wide range of ship types.
+
+00:58.640 --> 01:02.264
+For your ship type, MarinAX selects the five baselines
+
+01:02.264 --> 01:05.443
+closest to your target block coefficient.
+
+01:05.740 --> 01:07.380
+It generates five hulls.
+
+01:07.380 --> 01:10.473
+MAX ranks them by predicted resistance.
+
+01:10.780 --> 01:13.081
+You choose which hull to take forward.
+
+01:14.010 --> 01:16.943
+Compare the slender entrance of a container ship
+
+01:16.943 --> 01:19.319
+with the fuller bow of a tanker.
+
+01:19.540 --> 01:24.999
+You can also generate hull forms for LNG and LPG carriers.
+
+01:25.320 --> 01:27.442
+Inspect the hull from any angle.
+
+01:27.442 --> 01:31.781
+Check displacement and the longitudinal center of buoyancy.
+
+01:32.010 --> 01:35.378
+Or import an existing hull as your starting point.
+
+01:35.660 --> 01:40.159
+Modify the bow and stern to redistribute volume along the hull.
+
+01:40.320 --> 01:45.267
+Adjust individual sections to explore shapes ranging from U to V.
+
+01:45.570 --> 01:48.984
+Compare predicted resistance against a common baseline
+
+01:48.984 --> 01:51.178
+at the same speed and draft.
+
+01:51.480 --> 01:56.661
+The response map shows which combinations reduce resistance and by how much.
+
+01:56.990 --> 01:58.945
+Here, the AI model predicts
+
+01:58.945 --> 02:02.854
+a pressure distribution close to the CFD result.
+
+02:03.070 --> 02:07.398
+A shared color scale reveals where the pressure rises around the bow.
+
+02:07.740 --> 02:09.510
+Flow at the stern influences
+
+02:09.510 --> 02:13.284
+both hull resistance and self-propulsion performance.
+
+02:13.510 --> 02:18.009
+MarinAX uses AI to predict the wake quickly and accurately.
+
+02:18.160 --> 02:22.488
+The velocity map shows where the propeller encounters slower inflow.
+
+02:22.760 --> 02:26.166
+Design energy-saving devices by setting parameters
+
+02:26.166 --> 02:29.115
+such as duct radius, chord and pitch.
+
+02:29.430 --> 02:31.756
+Select a station and waterline.
+
+02:31.756 --> 02:36.169
+MarinAX aligns the fin with the local surface normal.
+
+02:36.450 --> 02:41.759
+Use CFD to see how the fin accelerates the flow toward the propeller.
+
+02:42.030 --> 02:46.593
+Compare the two wake maps to see where the axial velocity changes.
+
+02:46.860 --> 02:51.999
+The wave profile shows how the water surface rises and falls along the hull.
+
+02:52.240 --> 02:56.312
+The wave pattern reveals how the bow and stern waves interact.
+
+02:56.850 --> 03:01.797
+MAX, can you modify the hull form and compare how each design performs?
+
+03:02.080 --> 03:04.211
+Yes. I’ll start with the bow,
+
+03:04.211 --> 03:09.053
+predict performance changes with AI, and analyze the trends.
+
+03:09.470 --> 03:12.222
+MAX compares each combination of parameters
+
+03:12.222 --> 03:15.398
+with the original hull at the same section.
+
+03:15.570 --> 03:18.618
+Rank the alternatives by predicted resistance.
+
+03:18.950 --> 03:22.489
+Review the most promising hulls in three dimensions
+
+03:22.489 --> 03:25.900
+and select candidates for CFD verification.
